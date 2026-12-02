@@ -1,5 +1,11 @@
 # Thistle & Tide
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/SP266/makefun-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/SP266/makefun-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+A small offline garden keeper made for make.fun's [best gardening game bounty](https://make.fun/bounty/best-gardening-game-20261201-2200).
+
 A tiny, self-contained garden keeper. Plant little seeds, give thirsty seedlings a drink, pull weeds, shoo snails, and gather ripe crops before spring ends.
 
 ## Play
